@@ -1,0 +1,9 @@
+# Build directory
+build/
+
+# Compiled binaries
+benchmark_mlt
+benchmark_sdl2
+
+# Audio test file (too large for repo)
+*.wav
